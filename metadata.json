@@ -1,0 +1,6 @@
+{
+  "name": "ORBITG-ENG-003",
+  "description": "Master Spacecraft System Design & Engineering Blueprint for ORBITG active orbital debris removal mission targeting ESA Envisat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
